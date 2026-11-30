@@ -1,15 +1,5 @@
 [
   {
-    "titre": "Rencontre littéraire avec Marie-Renée Lavoie",
-    "date": "29 novembre 2026",
-    "horaire": "14 h à 15 h 15",
-    "seances": [],
-    "lieu": "Bibliothèque Robert-Lussier",
-    "prix": "Gratuit",
-    "inscription": "Requise",
-    "url_source": "https://repentigny.ca/evenement/rencontre-litteraire-avec-marie-renee-lavoie"
-  },
-  {
     "titre": "Spectacle : Le chat du père Noël",
     "date": "02 décembre 2026",
     "horaire": "18 h 45 à 19 h 30",
@@ -38,5 +28,15 @@
     "prix": "Gratuit",
     "inscription": "Requise",
     "url_source": "https://repentigny.ca/evenement/rencontre-avec-laurence-florisca-rivard"
+  },
+  {
+    "titre": "Journée internationale des bénévoles 2026",
+    "date": "04 décembre 2026",
+    "horaire": "14 h",
+    "seances": [],
+    "lieu": "Centre à Nous",
+    "prix": "10,00$",
+    "inscription": "Requise",
+    "url_source": "https://repentigny.ca/evenement/journee-internationale-des-benevoles-2026"
   }
 ]
