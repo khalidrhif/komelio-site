@@ -38,5 +38,15 @@
     "prix": "10,00$",
     "inscription": "Requise",
     "url_source": "https://repentigny.ca/evenement/journee-internationale-des-benevoles-2026"
+  },
+  {
+    "titre": "Atelier créatif des Fêtes",
+    "date": "05 décembre 2026",
+    "horaire": "13 h 30 à 14 h 30",
+    "seances": [],
+    "lieu": "Bibliothèque Robert-Lussier",
+    "prix": "Gratuit",
+    "inscription": "À vérifier",
+    "url_source": "https://repentigny.ca/evenement/atelier-creatif-des-fetes"
   }
 ]
