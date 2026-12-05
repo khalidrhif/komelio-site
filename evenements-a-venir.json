@@ -1,15 +1,5 @@
 [
   {
-    "titre": "Journée internationale des bénévoles 2026",
-    "date": "04 décembre 2026",
-    "horaire": "14 h",
-    "seances": [],
-    "lieu": "Centre à Nous",
-    "prix": "10,00$",
-    "inscription": "Requise",
-    "url_source": "https://repentigny.ca/evenement/journee-internationale-des-benevoles-2026"
-  },
-  {
     "titre": "Atelier créatif des Fêtes",
     "date": "05 décembre 2026",
     "horaire": "13 h 30 à 14 h 30",
@@ -28,5 +18,25 @@
     "prix": "6,50$",
     "inscription": "Requise",
     "url_source": "https://repentigny.ca/evenement/fabrique-de-noel"
+  },
+  {
+    "titre": "Rythme et fantaisie de Noël",
+    "date": "06 décembre 2026",
+    "horaire": "13 h 30 à 14 h 30",
+    "seances": [],
+    "lieu": "Bibliothèque Robert-Lussier",
+    "prix": "Gratuit",
+    "inscription": "À vérifier",
+    "url_source": "https://repentigny.ca/evenement/rythme-et-fantaisie-de-noel"
+  },
+  {
+    "titre": "Matinée en famille",
+    "date": "06 décembre 2026",
+    "horaire": "10 h à 12 h",
+    "seances": [],
+    "lieu": "Centre d'art Diane-Dufresne",
+    "prix": "Gratuit",
+    "inscription": "Requise",
+    "url_source": "https://repentigny.ca/evenement/matinee-en-famille"
   }
 ]
