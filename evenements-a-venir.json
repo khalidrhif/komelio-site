@@ -1,25 +1,5 @@
 [
   {
-    "titre": "Atelier créatif des Fêtes",
-    "date": "05 décembre 2026",
-    "horaire": "13 h 30 à 14 h 30",
-    "seances": [],
-    "lieu": "Bibliothèque Robert-Lussier",
-    "prix": "Gratuit",
-    "inscription": "À vérifier",
-    "url_source": "https://repentigny.ca/evenement/atelier-creatif-des-fetes"
-  },
-  {
-    "titre": "Fabrique de Noël",
-    "date": "05 décembre 2026",
-    "horaire": "10 h",
-    "seances": [],
-    "lieu": "Centre d'art Diane-Dufresne",
-    "prix": "6,50$",
-    "inscription": "Requise",
-    "url_source": "https://repentigny.ca/evenement/fabrique-de-noel"
-  },
-  {
     "titre": "Rythme et fantaisie de Noël",
     "date": "06 décembre 2026",
     "horaire": "13 h 30 à 14 h 30",
@@ -38,5 +18,25 @@
     "prix": "Gratuit",
     "inscription": "Requise",
     "url_source": "https://repentigny.ca/evenement/matinee-en-famille"
+  },
+  {
+    "titre": "Noël au Centre aquatique!",
+    "date": "07 décembre 2026",
+    "horaire": "Toute la journée",
+    "seances": [],
+    "lieu": "Lieu à vérifier",
+    "prix": "Gratuit",
+    "inscription": "À vérifier",
+    "url_source": "https://repentigny.ca/evenement/noel-au-centre-aquatique"
+  },
+  {
+    "titre": "Apéro littéraire avec Maya Cousineau Mollen",
+    "date": "10 décembre 2026",
+    "horaire": "19 h à 20 h 15",
+    "seances": [],
+    "lieu": "Bibliothèque Robert-Lussier",
+    "prix": "Gratuit",
+    "inscription": "Requise",
+    "url_source": "https://repentigny.ca/evenement/apero-litteraire-avec-maya-cousineau-mollen"
   }
 ]
