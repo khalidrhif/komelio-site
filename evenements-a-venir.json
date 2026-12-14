@@ -1,1 +1,12 @@
-[]
+[
+  {
+    "titre": "Conférence : Le seigneur Jean-Baptiste Normand et le manoir Normand, deux présences discrètes",
+    "date": "17 janvier 2027",
+    "horaire": "14 h à 21 h",
+    "seances": [],
+    "lieu": "Hôtel de ville de Repentigny",
+    "prix": "10,00$",
+    "inscription": "Requise",
+    "url_source": "https://repentigny.ca/evenement/conference-le-seigneur-jean-baptiste-normand-et-le-manoir-normand-deux-presences"
+  }
+]
