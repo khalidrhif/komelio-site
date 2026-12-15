@@ -8,5 +8,25 @@
     "prix": "10,00$",
     "inscription": "Requise",
     "url_source": "https://repentigny.ca/evenement/conference-le-seigneur-jean-baptiste-normand-et-le-manoir-normand-deux-presences"
+  },
+  {
+    "titre": "Conférence : Démarrer votre 1er potager écologique",
+    "date": "20 janvier 2027",
+    "horaire": "18 h 30",
+    "seances": [],
+    "lieu": "Bibliothèque Robert-Lussier",
+    "prix": "Gratuit",
+    "inscription": "À vérifier",
+    "url_source": "https://repentigny.ca/evenement/conference-demarrer-votre-1er-potager-ecologique"
+  },
+  {
+    "titre": "Biblio-Pédago",
+    "date": "22 janvier 2027",
+    "horaire": "13 h 30 à 15 h 30",
+    "seances": [],
+    "lieu": "Bibliothèque Robert-Lussier",
+    "prix": "Gratuit",
+    "inscription": "À vérifier",
+    "url_source": "https://repentigny.ca/evenement/biblio-pedago-1"
   }
 ]
