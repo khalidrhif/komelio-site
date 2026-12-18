@@ -1,5 +1,15 @@
 [
   {
+    "titre": "Cinéma en famille - La Guerre des tuques",
+    "date": "29 décembre 2026",
+    "horaire": "10 h 30",
+    "seances": [],
+    "lieu": "Centre communautaire Laurent-Venne",
+    "prix": "3,30$",
+    "inscription": "À vérifier",
+    "url_source": "https://repentigny.ca/evenement/cinema-en-famille-la-guerre-des-tuques"
+  },
+  {
     "titre": "Conférence : Le seigneur Jean-Baptiste Normand et le manoir Normand, deux présences discrètes",
     "date": "17 janvier 2027",
     "horaire": "14 h à 21 h",
@@ -18,15 +28,5 @@
     "prix": "Gratuit",
     "inscription": "À vérifier",
     "url_source": "https://repentigny.ca/evenement/conference-demarrer-votre-1er-potager-ecologique"
-  },
-  {
-    "titre": "Biblio-Pédago",
-    "date": "22 janvier 2027",
-    "horaire": "13 h 30 à 15 h 30",
-    "seances": [],
-    "lieu": "Bibliothèque Robert-Lussier",
-    "prix": "Gratuit",
-    "inscription": "À vérifier",
-    "url_source": "https://repentigny.ca/evenement/biblio-pedago-1"
   }
 ]
