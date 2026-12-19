@@ -28,5 +28,25 @@
     "prix": "Gratuit",
     "inscription": "À vérifier",
     "url_source": "https://repentigny.ca/evenement/conference-demarrer-votre-1er-potager-ecologique"
+  },
+  {
+    "titre": "Biblio-Pédago",
+    "date": "22 janvier 2027",
+    "horaire": "13 h 30 à 15 h 30",
+    "seances": [],
+    "lieu": "Bibliothèque Robert-Lussier",
+    "prix": "Gratuit",
+    "inscription": "À vérifier",
+    "url_source": "https://repentigny.ca/evenement/biblio-pedago-1"
+  },
+  {
+    "titre": "Café Trico'thé",
+    "date": "25 janvier 2027",
+    "horaire": "13 h 30 à 15 h 30",
+    "seances": [],
+    "lieu": "Bibliothèque Robert-Lussier",
+    "prix": "Gratuit",
+    "inscription": "À vérifier",
+    "url_source": "https://repentigny.ca/evenement/cafe-tricothe-0"
   }
 ]
